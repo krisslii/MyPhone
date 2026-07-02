@@ -23,7 +23,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Папка:"
+        android:text="Пароль:"
         android:textSize="18sp"
         android:layout_marginTop="24dp" />
 
@@ -31,7 +31,7 @@
         android:id="@+id/folderInput"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Папка"
+        android:hint="Пароль"
         android:inputType="text"
         android:layout_marginTop="8dp" />
 
